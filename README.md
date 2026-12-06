@@ -18,18 +18,13 @@ Python · PostgreSQL · Pandas · SQLAlchemy · LLM API · LangGraph · SQLGlot 
 
 ## Workflow
 
-```text
-User Question
-     ↓
-SQL Generation
-     ↓
-SQL Validation
-     ↓
-PostgreSQL Execution
-     ↓
-AI Insight Generation
-     ↓
-Results & Visualizations
+```mermaid
+flowchart TD
+    A["User Question"] --> B["SQL Generation"]
+    B --> C["SQL Validation (SQLGlot)"]
+    C --> D["PostgreSQL Execution"]
+    D --> E["AI Insight Generation"]
+    E --> F["Results and Plotly Charts"]
 ```
 
 ## Dataset
