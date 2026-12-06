@@ -25,6 +25,7 @@ flowchart TD
     C --> D["PostgreSQL Execution"]
     D --> E["AI Insight Generation"]
     E --> F["Results and Plotly Charts"]
+```
 
 ## Dataset
 
