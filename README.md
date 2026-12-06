@@ -26,6 +26,15 @@ flowchart TD
     D --> E["AI Insight Generation"]
     E --> F["Results and Plotly Charts"]
 ```
+## Screenshots
+
+### Application Interface
+![Application Interface](images/app_interface.png)
+
+### Analysis Results
+![Analysis Results](images/result1.png)
+![Analysis Results](images/result2.png)
+![Analysis Results](images/result3.png)
 
 ## Dataset
 
