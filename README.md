@@ -44,4 +44,4 @@ Results & Visualizations
 
 ## Project Status
 
-Version 1 — Local AI-powered analytics application.
+Version 1 - Local AI-powered analytics application.
