@@ -32,6 +32,14 @@ AI Insight Generation
 Results & Visualizations
 ```
 
+```mermaid
+flowchart TD
+    A[User Question] --> B[Gemini SQL Generation]
+    B --> C[SQL Validation - SQLGlot]
+    C --> D[PostgreSQL Execution]
+    D --> E[AI Insight Generation]
+    E --> F[Results and Plotly Charts]
+
 ## Dataset
 
 **Olist Brazilian E-Commerce Dataset**
